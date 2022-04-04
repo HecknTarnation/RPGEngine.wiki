@@ -5,6 +5,6 @@ You can output text in one of two ways: placing text in-between two quotation ma
 
 # Functions
 There are many built-in functions available (including the previously mention loc function, which returns a string), but you can also make your own using the `function` keyword. 
-Ex: `function myFunction()  
-...
-end`  
+Ex: `function myFunction()`  
+`...`  
+`end`  
