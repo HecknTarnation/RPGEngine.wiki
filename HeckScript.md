@@ -12,4 +12,5 @@ end</pre>
   
 # Variables  
 Variables can be defined by doing `var (name) = (value)`  
-Global variables are defined in the GlobalVars variable in the HeckScript class. They are prefixed with a `$` as such `$global_var`. You can put custom global variables by either using the HeckScript class or by doing the following: `$(unique, unused, name) = (value)`.
+Global variables are defined in the GlobalVars variable in the HeckScript class. They are prefixed with a `$` as such `$global_var`.  
+You can put custom global variables by either using the HeckScript class or by doing the following: `$(unique, unused, name) = (value)`.
