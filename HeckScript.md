@@ -21,4 +21,4 @@ You can put custom global variables by either using the HeckScript class or by d
 
 # Inventory Management
 You can access the player's inventory via HeckScript. You can add, view, and remove items from it by using the `add_item(namespace:id)`, `view_inv()`, `remove_item(namespace:id)`.  
-The `view_inv()` function returns a ArrayList<Item>. You should set this equal to a variable to use it. `remove_item()` will remove the first instance of an item from the inventory.  
+The `view_inv()` function returns a ArrayList\<Item\>. You should set this equal to a variable to use it. `remove_item()` will remove the first instance of an item from the inventory.  
