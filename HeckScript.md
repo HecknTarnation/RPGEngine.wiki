@@ -18,3 +18,7 @@ end</pre>
 Variables can be defined by doing `var (name) = (value)`.  
 Global variables are defined in the GlobalVars variable in the HeckScript class. They are prefixed with a `$` as such `$global_var`.  
 You can put custom global variables by either using the HeckScript class or by doing the following: `$(unique, unused, name) = (value)`.
+
+# Inventory Management
+You can access the player's inventory via HeckScript. You can add, view, and remove items from it by using the `add_item(namespace:id)`, `view_inv()`, `remove_item(namespace:id)`.  
+The `view_inv()` function returns a ArrayList<Item>. You should set this equal to a variable to use it. `remove_item()` will remove the first instance of an item from the inventory.  
